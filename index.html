@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <!-- Focus Timer Card -->
+    <div class="container focus-container">
+      <div class="time-display">
+        <input type="number" id="minutes-input" value="25" min="0" max="99">
+        :
+        <input type="number" id="seconds-input" value="00" min="0" max="59">
+      </div>
+      <div class="controls">
+        <button class="button" id="start-btn">Start</button>
+        <button class="button" id="pause-btn">Pause</button>
+        <button class="button" id="clear-btn">Clear</button>
+      </div>
+      <div class="session">#1</div>
+    </div>
+
+    <!-- Break Timer Card (Teal, hidden until a focus session finishes) -->
+    <div class="container break-container hidden">
+      <div class="time-display break-display">
+        <input type="number" id="break-minutes-input" value="05" min="0" max="99">
+        :
+        <input type="number" id="break-seconds-input" value="00" min="0" max="59">
+      </div>
+      <div class="controls">
+        <button class="button" id="break-start-btn">Start</button>
+        <button class="button" id="break-pause-btn">Pause</button>
+        <button class="button" id="break-clear-btn">Clear</button>
+      </div>
+      <div class="session break-label">Break</div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
